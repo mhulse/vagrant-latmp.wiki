@@ -13,6 +13,32 @@
 - https://github.com/mcloide/vagrant-packer
 - https://stackoverflow.com/questions/38558730
 
+## Tips
+
+Validate your `VagrantFile` using:
+
+```bash
+$ vagrant validate
+```
+
+… and use `puts ...` to print debug messages to the console.
+
+Ruby conventions:
+
+- Use double quoted strings when you need to do: `"Hello #{var}"`
+
+This will show you what’s installed for a particular package:
+
+```bash
+$ yum list installed | grep "java"
+java-1.8.0-openjdk.x86_64            1:1.8.0.131-3.b12.el7_3         @updates
+java-1.8.0-openjdk-devel.x86_64      1:1.8.0.131-3.b12.el7_3         @updates
+java-1.8.0-openjdk-headless.x86_64   1:1.8.0.131-3.b12.el7_3         @updates
+javapackages-tools.noarch            3.4.1-11.el7                    @base
+python-javapackages.noarch           3.4.1-11.el7                    @base
+tzdata-java.noarch                   2017b-1.el7                     @updates
+```
+
 ## Code Snippets
 
 ```bash
