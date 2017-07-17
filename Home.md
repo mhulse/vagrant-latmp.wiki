@@ -15,6 +15,12 @@
 
 ## Tips
 
+Use `sed` to find/replace line if file:
+
+```bash
+sed -i 's/EnableSendfile on/EnableSendfile off/i' /etc/httpd/conf/httpd.conf
+```
+
 If Apache fails, run:
 
 ```bash
