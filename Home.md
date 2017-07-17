@@ -61,4 +61,14 @@ sudo rpm -ivh remi-release-7.rpm
 
 # https://serverfault.com/a/732473/277089
 sudo yum-config-manager --enable remi-php56
+```## Using host database
+
+You can use an MySQL database (for example) on the host machine; get the 
+
+```bash
+$ vagrant ssh
+$ netstat -rn | grep "^0.0.0.0 " | cut -d " " -f10
+10.0.2.2
 ```
+
+From there, just fire up MySQL and make sure your users/database exists.
