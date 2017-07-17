@@ -15,6 +15,12 @@
 
 ## Tips
 
+If Apache fails, run:
+
+```bash
+$ sudo journalctl -xe
+```
+
 Validate your `VagrantFile` using:
 
 ```bash
