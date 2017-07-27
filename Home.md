@@ -35,7 +35,16 @@ $ vagrant validate
 
 … and use `puts ...` to print debug messages to the console.
 
-Ruby conventions:
+If you need to clean up a box you no longer want and/or if you want to start fresh:
+
+```bash
+$ vagrant global-status
+# Find id of box you want to completely remove, and:
+$ vagrant destroy 06115b2
+$ vagrant box remove 06115b2
+```
+
+### Ruby conventions:
 
 - Use double quoted strings when you need to do: `"Hello #{var}"`
 
