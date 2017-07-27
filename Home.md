@@ -44,6 +44,13 @@ $ vagrant destroy 06115b2
 $ vagrant box remove 06115b2
 ```
 
+If you need to be root, do this:
+
+```bash
+$ su -
+# Password is `vagrant`.
+```
+
 ### Ruby conventions:
 
 - Use double quoted strings when you need to do: `"Hello #{var}"`
