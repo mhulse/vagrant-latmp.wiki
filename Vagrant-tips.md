@@ -1,0 +1,32 @@
+
+
+Here’s a few useful commands:
+
+```bash
+# Start VM:
+$ vagrant up
+# Reload, no provision:
+$ vagrant reload
+# Reload and provision:
+$ vagrant reload --provision
+# SSH into VM:
+$ vagrant ssh
+# Suspend VM rather than fully shutting it down or destroying it:
+$ vagrant suspend
+# Resume previously suspended VM:
+$ vagrant resume
+# Shut down VM:
+$ vagrant halt
+# Terminate the use of any resources by the virtual machine:
+$ vagrant destroy
+# Completely remove the box file:
+$ vagrant box remove
+```
+
+A full list of Vagrant’s CLI commands can be found here: [Command-Line Interface](https://www.vagrantup.com/docs/cli/).
+
+When running `vagrant up`, Vagrant will install dependencies as defined by the provisioning script(s); this is called “[Automatic Provisioning](https://www.vagrantup.com/intro/getting-started/provisioning.html)”.
+
+If you make any modifications to the [`Vagrantfile`](Vagrantfile), `reload` should be called.
+
+If you make changes to your `Vagrantfile`’s provisioner’s (i.e., any shell scripts in [`bootstrap/`](bootstrap/)), you’ll want to call `reload --provision`.
