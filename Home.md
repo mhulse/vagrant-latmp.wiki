@@ -11,3 +11,5 @@
 ## [[Default demo apps]]
 
 ## [[Vagrant tips]]
+
+## [[Development tips]]
