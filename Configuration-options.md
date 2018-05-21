@@ -1,4 +1,4 @@
-The following options can be set in the [`Vagrantfile`](../Vagrantfile):
+The following options can be set in the `Vagrantfile`:
 
 - `NETWORK_IP`: Leave blank for DHCP (default), or `192.168.x.x` for a static IP
 - `NETWORK_TYPE`: Valid values: `public` (default) or `private`
@@ -6,7 +6,7 @@ The following options can be set in the [`Vagrantfile`](../Vagrantfile):
 - `VM_CPUS`: VM CPU count.
 - `VM_CPU_CAP`: CPU execution cap percentage.
 
-The following options can be adjusted in the [`bootstrap/init.sh`](bootstrap/init.sh):
+The following options can be adjusted in the `bootstrap/init.sh`:
 
 - `PHP_VERSION`: Valid values: `5.6`, `7.0`, `7.1`, `7.2`
 - `PHP_MEMORY_LIMIT`
