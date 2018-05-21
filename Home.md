@@ -9,3 +9,5 @@
 ## [[Mounting VM as disk]]
 
 ## [[Default demo apps]]
+
+## [[Vagrant tips]]
