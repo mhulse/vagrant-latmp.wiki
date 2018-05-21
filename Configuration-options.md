@@ -1,4 +1,4 @@
-The following options can be set in the [`Vagrantfile`](../../Vagrantfile):
+The following options can be set in the [`Vagrantfile`](../Vagrantfile):
 
 - `NETWORK_IP`: Leave blank for DHCP (default), or `192.168.x.x` for a static IP
 - `NETWORK_TYPE`: Valid values: `public` (default) or `private`
