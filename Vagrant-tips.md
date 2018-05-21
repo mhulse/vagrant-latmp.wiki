@@ -9,6 +9,8 @@ $ vagrant up
 $ vagrant reload
 # Reload and provision:
 $ vagrant reload --provision
+# List port info:
+$ vagrant port
 # SSH into VM:
 $ vagrant ssh
 # Suspend VM rather than fully shutting it down or destroying it:
