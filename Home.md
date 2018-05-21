@@ -1,5 +1,7 @@
 ## [[Installation]]
 
+## [[Configuration options]]
+
 ## [[Links]]
 
 ## [[ Tips ]]
