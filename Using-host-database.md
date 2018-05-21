@@ -1,9 +1,0 @@
-You can use an MySQL database (for example) on the host machine; get the 
-
-```bash
-$ vagrant ssh
-$ netstat -rn | grep "^0.0.0.0 " | cut -d " " -f10
-10.0.2.2
-```
-
-From there, just fire up MySQL and make sure your users/database exists.
