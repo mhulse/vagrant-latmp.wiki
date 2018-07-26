@@ -1,5 +1,11 @@
 The following things are OK to ignore when provisioning.
 
+## SELinux
+
+```bash
+    default: setenforce: SELinux is disabled
+```
+
 ## Symlink creation
 
 ```bash
