@@ -74,7 +74,7 @@ end
 Next, via command line:
 
 ```bash
-$ vagrant up # both machines boot up. Then ...
+$ vagrant up # All machines boot up. Then …
 $ vagrant ssh cindy
 # … or:
 $ vagrant ssh debbie
