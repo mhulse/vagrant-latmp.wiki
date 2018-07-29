@@ -8,10 +8,10 @@
 
 ## [[Vagrant CLI commands]]
 
-## [[Vagrantfile tips]]
-
 ## [[Troubleshooting]]
 
 ## [[Provisioning warning messages]]
+
+## [Vagrantfile tips](../../mhulse.github.io/wiki/Vagrant-tips-and-tricks)
 
 ## [[Links]]
