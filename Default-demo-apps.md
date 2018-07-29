@@ -11,3 +11,11 @@ On macOS, the hosts file is located at `/private/etc/hosts`; after editing this 
 - **Tip:** Use [`Hosts.prefpane`](https://github.com/specialunderwear/Hosts.prefpane/downloads) and use a GUI to manage your hosts file.
 
 In your browser, visit <http://http.local>, <http://tomcat.local> and <http://node.local> to view the demo Apache HTTP, Apache Tomcat and Node.js pages, respectively.
+
+## phpMyAdmin
+
+phpMyAdmin can be accessed at `<ip>/phpmyadmin` or `http.local/phpmyadmin`; login using `root` with no password.
+
+## MailCatcher
+
+MailCatcher can be accessed at `<ip>:1080`; if not accessible, you may need to run this command as root: `mailcatcher --ip=0.0.0.0`.
