@@ -2,7 +2,7 @@
 
 ## [[Configuration options]]
 
-## [[Vagrant tips]]
+## [[Vagrant CLI commands]]
 
 ## [[Multiple VMs in one Vagrantfile]]
 
