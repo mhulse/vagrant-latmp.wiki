@@ -35,7 +35,7 @@ If you make any modifications to the [`Vagrantfile`](../blob/master/Vagrantfile)
 
 If you make changes to your `Vagrantfile`’s provisioner’s (i.e., any shell scripts in [`vagrant/bootstrap/`](../blob/master/vagrant/bootstrap/)), you’ll want to call `reload --provision`.
 
-## Multiple VMs
+## Multiple VMs in one
 
 Example `Vagrantfile`:
 
