@@ -1,4 +1,4 @@
-Useful commands:
+Useful CLI commands:
 
 ```bash
 # Validate your `VagrantFile` using:
