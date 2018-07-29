@@ -5,7 +5,6 @@
 Example `Vagrantfile`:
 
 ```ruby
-
 Vagrant.configure("2") do |config|
 
     config.vm.define "debbie" do |debbie|
@@ -15,18 +14,6 @@ Vagrant.configure("2") do |config|
         debbie.vm.network :forwarded_port, host: 3306, guest: 3306
         debbie.vm.network :forwarded_port, host: 2299, guest: 22
         debbie.vm.provision "shell", inline: "echo Hello"
-    end
-    
-    config.vm.define "cindy" do |cindy|
-        # ...
-    end
-    
-    config.vm.define "chelsea" do |chelsea|
-        # ...
-    end
-    
-    config.vm.define "cathy" do |cathy|
-        # ...
     end
     
 end
