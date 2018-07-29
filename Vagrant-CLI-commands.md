@@ -1,5 +1,3 @@
-Useful CLI commands:
-
 ```bash
 # Validate your `VagrantFile` using:
 $ vagrant validate
