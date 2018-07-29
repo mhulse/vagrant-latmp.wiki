@@ -52,7 +52,7 @@ Start "" "C:\Program Files (x86)\SFTP Net Drive 2017\Sftpnetdrive.exe" start /pr
 
 ![](https://user-images.githubusercontent.com/218624/40318023-196b09a8-5cd8-11e8-91ac-420b3ba5002b.png)
 
-## macOS
+## Mac OS
 
 Download and install FUSE and SSHFS from [FUSE for macOS](https://osxfuse.github.io/).
 
