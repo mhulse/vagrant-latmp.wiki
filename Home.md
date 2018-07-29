@@ -4,6 +4,8 @@
 
 ## [[Vagrant tips]]
 
+## [[Multiple VMs in one Vagrantfile]]
+
 ## [[Development tips]]
 
 ## [[Default demo apps]]
