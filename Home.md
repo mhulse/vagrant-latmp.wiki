@@ -12,10 +12,6 @@
 
 ## [[Troubleshooting]]
 
-## [[Multiple VMs in one Vagrantfile]]
-
-## [[Mounting VM as disk]]
-
 ## [[Provisioning warning messages]]
 
 ## [[Links]]
