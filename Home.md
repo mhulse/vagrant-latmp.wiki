@@ -2,13 +2,13 @@
 
 ## [[Installation]]
 
-## [[Vagrant CLI commands]]
-
-## [[Multiple VMs in one Vagrantfile]]
+## [[Demo apps and tools]]
 
 ## [[MySQL database]]
 
-## [[Default demo apps]]
+## [[Vagrant CLI commands]]
+
+## [[Multiple VMs in one Vagrantfile]]
 
 ## [[Mounting VM as disk]]
 
