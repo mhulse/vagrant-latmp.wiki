@@ -1,6 +1,6 @@
 ## [[Installation]]
 
-## [[Configuration options]]
+## [[Provisioning configuration options]]
 
 ## [[Vagrant CLI commands]]
 
