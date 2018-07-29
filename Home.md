@@ -8,6 +8,8 @@
 
 ## [[Vagrant CLI commands]]
 
+## [[Vagrantfile tips]]
+
 ## [[Multiple VMs in one Vagrantfile]]
 
 ## [[Mounting VM as disk]]
