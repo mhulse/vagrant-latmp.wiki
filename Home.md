@@ -14,6 +14,6 @@
 
 ## [[Provisioning warning messages]]
 
-## [[Vagrantfile and provisioning development tips]]
+## [[Troubleshooting]]
 
 ## [[Links]]
