@@ -12,6 +12,6 @@
 
 ## [[Provisioning warning messages]]
 
-## [Vagrantfile tips](../../mhulse.github.io/wiki/Vagrant-tips-and-tricks)
+## [Vagrant tips and tricks](../../mhulse.github.io/wiki/Vagrant-tips-and-tricks)
 
 ## [[Links]]
