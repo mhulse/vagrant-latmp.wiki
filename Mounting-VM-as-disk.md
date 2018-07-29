@@ -16,6 +16,23 @@ Vagrant.configure("2") do |config|
         debbie.vm.provision "shell", inline: "echo Hello"
     end
     
+    config.vm.define "cindy" do |cindy|
+        cindy.vm.box = "bento/centos-7.2"
+        cindy.vm.network :forwarded_port, host: 8888, guest: 88
+        cindy.vm.network :forwarded_port, host: 8080, guest: 80
+        cindy.vm.network :forwarded_port, host: 3333, guest: 3306
+        cindy.vm.network :forwarded_port, host: 2298, guest: 22
+        cindy.vm.provision "shell", inline: "echo Hello"
+    end
+    
+    config.vm.define "chelsea" do |chelsea|
+        # ...
+    end
+    
+    config.vm.define "cathy" do |cathy|
+        # ...
+    end
+    
 end
 ```
 
@@ -26,6 +43,9 @@ Create a `debbie-ap.bat` file on your desktop:
 ```bat
 @echo off
 Start "" "C:\Program Files (x86)\SFTP Net Drive 2017\Sftpnetdrive.exe" start /profile:"debbie"
+Start "" "C:\Program Files (x86)\SFTP Net Drive 2017\Sftpnetdrive.exe" start /profile:"cindy"
+Start "" "C:\Program Files (x86)\SFTP Net Drive 2017\Sftpnetdrive.exe" start /profile:"chelsea"
+Start "" "C:\Program Files (x86)\SFTP Net Drive 2017\Sftpnetdrive.exe" start /profile:"cathy"
 ```
 
 ![](https://user-images.githubusercontent.com/218624/40318022-1950eb40-5cd8-11e8-9a61-5a6daf2d63ce.png)
