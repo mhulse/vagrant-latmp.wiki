@@ -6,7 +6,7 @@
 
 ## [[Multiple VMs in one Vagrantfile]]
 
-## [[Development tips]]
+## [[MySQL database]]
 
 ## [[Default demo apps]]
 
