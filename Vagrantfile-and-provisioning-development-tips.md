@@ -1,10 +1,21 @@
+## General shell scripting tips
+
 Use `sed` to find/replace line if file:
 
 ```bash
 sed -i 's/EnableSendfile on/EnableSendfile off/i' /etc/httpd/conf/httpd.conf
 ```
 
-If Apache fails, run:
+If you need to be root, do this:
+
+```bash
+$ su -
+# Password is `vagrant`.
+```
+
+## CentOS tips
+
+If Apache fails to (re)start for some reason, run:
 
 ```bash
 $ sudo journalctl -xe
@@ -21,34 +32,6 @@ active
 $ sudo systemctl restart tomcat
 ```
 
-Validate your `VagrantFile` using:
-
-```bash
-$ vagrant validate
-```
-
-… and use `puts ...` to print debug messages to the console.
-
-If you need to clean up a box you no longer want and/or if you want to start fresh:
-
-```bash
-$ vagrant global-status
-# Find id of box you want to completely remove, and:
-$ vagrant destroy 06115b2
-$ vagrant box remove 06115b2
-```
-
-If you need to be root, do this:
-
-```bash
-$ su -
-# Password is `vagrant`.
-```
-
-### Ruby conventions:
-
-- Use double quoted strings when you need to do: `"Hello #{var}"`
-
 This will show you what’s installed for a particular package:
 
 ```bash
@@ -60,3 +43,25 @@ javapackages-tools.noarch            3.4.1-11.el7                    @base
 python-javapackages.noarch           3.4.1-11.el7                    @base
 tzdata-java.noarch                   2017b-1.el7                     @updates
 ```
+
+## Vagrant tips
+
+Validate your `VagrantFile` using:
+
+```bash
+$ vagrant validate
+```
+
+If you need to clean up a box you no longer want and/or if you want to start fresh:
+
+```bash
+$ vagrant global-status
+# Find id of box you want to completely remove, and:
+$ vagrant destroy 06115b2
+$ vagrant box remove 06115b2
+```
+
+## Ruby tips
+
+- Use double quoted strings when you need to do: `"Hello #{var}"`
+- Use `puts ...` to print debug messages to the console.
