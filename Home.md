@@ -12,7 +12,7 @@
 
 ## [[Mounting VM as disk]]
 
-## [[Warning message (red text) OK to ignore list]]
+## [[Provisioning warning messages]]
 
 ## [[Vagrantfile and provisioning development tips]]
 
