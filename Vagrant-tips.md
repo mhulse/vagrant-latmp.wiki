@@ -1,6 +1,4 @@
-
-
-Here’s a few useful commands:
+Useful commands:
 
 ```bash
 # Start VM:
@@ -29,6 +27,21 @@ A full list of Vagrant’s CLI commands can be found here: [Command-Line Interfa
 
 When running `vagrant up`, Vagrant will install dependencies as defined by the provisioning script(s); this is called “[Automatic Provisioning](https://www.vagrantup.com/intro/getting-started/provisioning.html)”.
 
-If you make any modifications to the [`Vagrantfile`](Vagrantfile), `reload` should be called.
+If you make any modifications to the [`Vagrantfile`](../Vagrantfile), `reload` should be called.
 
-If you make changes to your `Vagrantfile`’s provisioner’s (i.e., any shell scripts in [`bootstrap/`](bootstrap/)), you’ll want to call `reload --provision`.
+If you make changes to your `Vagrantfile`’s provisioner’s (i.e., any shell scripts in [`vagrant/bootstrap/`](../vagrant/bootstrap/)), you’ll want to call `reload --provision`.
+
+Validate your `VagrantFile` using:
+
+```bash
+$ vagrant validate
+```
+
+If you need to clean up a box you no longer want and/or if you want to start fresh:
+
+```bash
+$ vagrant global-status
+# Find id of box you want to completely remove, and:
+$ vagrant destroy 06115b2
+$ vagrant box remove 06115b2
+```
