@@ -2,8 +2,10 @@ On the “host” computer (i.e. **NOT** the VM), add these lines to your hosts 
 
 ```text
 <ip> http.local
+<ip> php.local
 <ip> tomcat.local
 <ip> node.local
+<ip> ruby.local
 ```
 
 On macOS, the hosts file is located at `/private/etc/hosts`; after editing this file, run `dscacheutil -flushcache` from the command line.
