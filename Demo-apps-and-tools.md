@@ -12,7 +12,13 @@ On macOS, the hosts file is located at `/private/etc/hosts`; after editing this 
 
 - **Tip:** Use [`Hosts.prefpane`](https://github.com/specialunderwear/Hosts.prefpane/downloads) and use a GUI to manage your hosts file.
 
-In your browser, visit <http://http.local>, <http://tomcat.local> and <http://node.local> to view the demo Apache HTTP, Apache Tomcat and Node.js pages, respectively.
+In your browser, you should be able to visit demo sites/pages for:
+
+- <http://http.local> Apache HTTP
+- <http://php.local> PHP
+- <http://tomcat.local> Apache Tomcat
+- <http://node.local> Node.js
+- <http://ruby.local> Ruby
 
 ## phpMyAdmin
 
