@@ -17,3 +17,11 @@ The following options can be adjusted in the `vagrant/bootstrap/init.sh`:
 - `GIT_CONFIG_NAME`
 - `GIT_CONFIG_EMAIL`
 - `RUBY_VERSION`
+
+Optionally, you can disable packages/tools by commenting out `source` lines in `vagrant/bootstrap/init.sh` for example:
+
+```bash
+# source /vagrant/bootstrap/ruby.sh
+```
+
+By doing this, the provisioning process should go faster.
