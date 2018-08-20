@@ -1,3 +1,5 @@
+## `Vagrantfile`
+
 The following options can be set in the `Vagrantfile`:
 
 - `NETWORK_IP`: Leave blank for DHCP (default), or `192.168.x.x` for a static IP
@@ -5,6 +7,8 @@ The following options can be set in the `Vagrantfile`:
 - `VM_MEMORY`: VM RAM usage.
 - `VM_CPUS`: VM CPU count.
 - `VM_CPU_CAP`: CPU execution cap percentage.
+
+## `init.sh`
 
 The following options can be adjusted in the `vagrant/bootstrap/init.sh`:
 
