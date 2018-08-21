@@ -1,5 +1,11 @@
 ## Services not starting during provisioning
 
+For general Apache info:
+
+```bash
+$ sudo systemctl status httpd.service
+```
+
 If Vagrant up succeeds, yet sites fail to load, then:
 
 ```bash
