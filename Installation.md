@@ -27,7 +27,7 @@ Navigate to `vagrant/<name of project>` and install this code using one of these
 1. Clone it: `$ git clone https://github.com/mhulse/vagrant-latmp.git .`
 1. Fork it and clone: `$ git clone git@github.com:<username>/vagrant-latmp.git .`
 
-Once installed and [configured](Configuration-options), run:
+Once installed and [configured](Pre-installation-configuration-options), run:
 
 ```bash
 $ vagrant up
