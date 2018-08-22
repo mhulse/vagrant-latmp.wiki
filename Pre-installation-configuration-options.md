@@ -28,4 +28,4 @@ Optionally, you can disable packages/tools by commenting out `source` lines in `
 # source /vagrant/bootstrap/ruby.sh
 ```
 
-By doing this, the provisioning process should go faster.
+Disable what you don’t need to speed up the provisioning process.
