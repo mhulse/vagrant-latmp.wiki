@@ -33,7 +33,7 @@ Once installed and [configured](Configuration-options), run:
 $ vagrant up
 ```
 
-This command will download (first time installs), configure (using [`bootstrap/init.sh`](init.sh)) and start the virtual machine.
+This command will download (first time installs), configure (using [`vagrant/bootstrap/init.sh`](../../vagrant/bootstrap/init.sh)) and start the virtual machine.
 
 Connect to the virtual machine using:
 
