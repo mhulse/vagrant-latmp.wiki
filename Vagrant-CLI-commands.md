@@ -19,8 +19,10 @@ $ vagrant resume
 $ vagrant halt
 # Terminate the use of any resources by the virtual machine:
 $ vagrant destroy
+# List boxes:
+$ vagrant box list
 # Completely remove the box file:
-$ vagrant box remove
+$ vagrant box remove <name>
 # See state of all active Vagrant environments:
 $ vagrant global-status
 ```
