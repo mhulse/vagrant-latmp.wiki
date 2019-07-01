@@ -25,6 +25,13 @@ $ vagrant box list
 $ vagrant box remove <name>
 # See state of all active Vagrant environments:
 $ vagrant global-status
+
+# Install a plugin (in this case, `vagrant-vbguest`):
+$ vagrant plugin install vagrant-vbguest
+# Update a plugin:
+$ vagrant plugin update vagrant-vbguest
+# Repairing a broken plugin install:
+$ vagrant plugin repair vagrant-vbguest
 ```
 
 A full list of Vagrant’s CLI commands can be found here: [Command-Line Interface](https://www.vagrantup.com/docs/cli/).
